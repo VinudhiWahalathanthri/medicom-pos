@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Medicom_Pharmacy">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/Medicom_Pharmacy.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
