@@ -105,4 +105,4 @@ The system is optimized for Windows OS but Java Swing allows it to run on any OS
 
 Reports require JasperReports templates located in src/lk/jiat/medicom/reports/.
 
-ENJOYYYYYYYYYYY 🌿☕
+ENJOYYYYYYYYYYY 🌿
